@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Centre for Arid Zone and Wetlands Ecology (CAWE)</title>
+  <meta name="description" content="Get in touch with the Centre for Arid Zone and Wetlands Ecology. View our email, phone number, physical address, and map location.">
+  <link rel="icon" type="image/png" href="images/emblem.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo-link" id="logo-anchor">
+        <img src="images/emblem.png" alt="CAWE Emblem" class="logo-img" id="nav-logo" style="border-radius: 50%;">
+        <div class="logo-text">
+          <span class="logo-title">CAWE-FUD</span>
+          <span class="logo-subtitle" style="font-size: 0.65rem;">Where Dry Meets Wet, Life Thrives</span>
+        </div>
+      </a>
+      
+      <button class="nav-toggle" aria-label="Toggle Navigation" id="mobile-nav-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-bar">
+        <ul class="nav-menu" id="primary-nav-menu">
+          <li><a href="index.html" class="nav-link" id="nav-home">Home</a></li>
+          <li><a href="about.html" class="nav-link" id="nav-about">About Us</a></li>
+          <li><a href="team.html" class="nav-link" id="nav-team">CAWE Team</a></li>
+          <li><a href="projects.html" class="nav-link" id="nav-projects">Projects</a></li>
+          <li><a href="gallery.html" class="nav-link" id="nav-gallery">Gallery/News</a></li>
+          <li><a href="contact.html" class="nav-link" id="nav-contact">Contact</a></li>
+          <li class="nav-socials" style="display: flex; gap: 0.8rem; align-items: center; margin-left: 1rem;">
+            <a href="https://www.linkedin.com/in/centre-for-arid-zone-and-wetlands-ecology-126007349" target="_blank" title="LinkedIn" style="color: var(--primary-teal); transition: color 0.3s;"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
+            <a href="https://www.facebook.com/share/18Wk1KqjZ5/?mibextid=wwXIfr" target="_blank" title="Facebook" style="color: var(--primary-teal); transition: color 0.3s;"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg></a>
+            <a href="mailto:cawe@fud.edu.ng" title="Email" style="color: var(--primary-teal); transition: color 0.3s;"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M0 3v18h24v-18h-24zm6.623 7.929l-4.623 5.712v-9.458l4.623 3.746zm-4.141-5.929h19.035l-9.517 7.713-9.518-7.713zm5.694 7.188l3.824 3.099 3.83-3.104 5.612 6.817h-18.779l5.513-6.812zm9.208-1.264l4.616-3.741v9.348l-4.616-5.607z"/></svg></a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Split Hero / Contact Content with Dune Background -->
+  <main>
+    <section class="contact-dunes-hero" id="contact-section">
+      <div class="container contact-container">
+        <div class="contact-grid">
+          
+          <!-- Contact Form Panel -->
+          <div class="contact-card-glass" id="contact-form-panel">
+            <h2>Get In Touch</h2>
+            <p>
+              Have a research inquiry, collaboration proposal, or want to learn more about our projects? Send us a message and our team will get back to you.
+            </p>
+            
+            <form class="contact-form" id="cawe-contact-form">
+              <div class="form-group-row">
+                <div class="form-group">
+                  <label for="contact-name" class="form-label">Full Name</label>
+                  <input type="text" id="contact-name" class="form-control" placeholder="Dr. John Doe" required>
+                </div>
+                <div class="form-group">
+                  <label for="contact-email" class="form-label">Email Address</label>
+                  <input type="email" id="contact-email" class="form-control" placeholder="john@example.com" required>
+                </div>
+              </div>
+              
+              <div class="form-group">
+                <label for="contact-subject" class="form-label">Subject</label>
+                <input type="text" id="contact-subject" class="form-control" placeholder="Collaboration / Partnership Inquiries" required>
+              </div>
+              
+              <div class="form-group">
+                <label for="contact-message" class="form-label">Your Message</label>
+                <textarea id="contact-message" class="form-control" placeholder="Type your message here..." required></textarea>
+              </div>
+              
+              <button type="submit" class="btn btn-sand" id="contact-submit-btn">Send Message</button>
+            </form>
+          </div>
+
+          <!-- Contact Details Panel -->
+          <div class="contact-details-panel">
+            
+            <!-- Details List -->
+            <div class="details-card" id="contact-details-card">
+              <h3>Office Information</h3>
+              <ul class="info-list">
+                <!-- Address -->
+                <li class="info-item">
+                  <div class="info-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
+                    </svg>
+                  </div>
+                  <div class="info-text">
+                    <span class="info-label">Address</span>
+                    <span class="info-value">Ibrahim Aliyu Bypass, Dutse Jigawa State, Nigeria. P.M.B. 7156 Dutse.</span>
+                  </div>
+                </li>
+
+                <!-- Phone -->
+                <li class="info-item">
+                  <div class="info-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-2.824-1.802-5.188-4.165-7-7l1.293-.97c.362-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z" />
+                    </svg>
+                  </div>
+                  <div class="info-text">
+                    <span class="info-label">Phone Numbers</span>
+                    <span class="info-value">08033239823<br>08060823804</span>
+                  </div>
+                </li>
+
+                <!-- Email -->
+                <li class="info-item">
+                  <div class="info-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
+                    </svg>
+                  </div>
+                  <div class="info-text">
+                    <span class="info-label">Email Address</span>
+                    <span class="info-value"><a href="mailto:cawe@fud.edu.ng">cawe@fud.edu.ng</a></span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Styled Map Mockup -->
+            <div class="map-card" id="contact-map-mockup">
+              <div class="map-mock">
+                <div class="map-marker">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="36" height="36">
+                    <path fill-rule="evenodd" d="M11.54 22.351l.07.04.028.016a.76.76 0 00.723 0l.028-.015.071-.041a16.975 16.975 0 001.144-.742c1.002-.722 2.607-2.037 3.824-3.784 1.253-1.802 2.083-3.902 2.083-6.07 0-4.627-3.773-8.4-8.4-8.4S3.6 5.873 3.6 10.5c0 2.168.83 4.268 2.083 6.07 1.217 1.747 2.822 3.062 3.824 3.784 1.002.722 2.607 2.037 3.824 3.784zM12 13.5a3 3 0 100-6 3 3 0 000 6z" clip-rule="evenodd" />
+                  </svg>
+                </div>
+                <h4>Federal University Dutse</h4>
+                <p>Ibrahim Aliyu Bypass, Dutse, Jigawa State, Nigeria</p>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <img src="images/emblem.png" alt="CAWE Emblem" class="footer-logo-img" style="border-radius: 50%;">
+          <span class="footer-logo-title">CAWE-FUD</span>
+        </div>
+        <p>
+          Affiliated with the Federal University Dutse, CAWE is committed to promoting biodiversity conservation, restoring fragile dryland systems, and protecting wetland sanctuaries across Nigeria.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="footer-title">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="team.html">CAWE Team</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="gallery.html">Gallery/News</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-title">Contact Info</h4>
+        <div class="footer-contact">
+          <div class="footer-contact-item">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
+            </svg>
+            <span>Ibrahim Aliyu Bypass, Dutse Jigawa State, Nigeria. P.M.B. 7156 Dutse.</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-2.824-1.802-5.188-4.165-7-7l1.293-.97c.362-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z" />
+            </svg>
+            <span>08033239823, 08060823804</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
+            </svg>
+            <span><a href="mailto:cawe@fud.edu.ng">cawe@fud.edu.ng</a></span>
+          </div>
+        </div>
+
+        <h4 class="footer-title" style="margin-top: 2rem;">Social Media</h4>
+        <div class="footer-social-buttons" style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 1rem;">
+          <a href="https://www.linkedin.com/in/centre-for-arid-zone-and-wetlands-ecology-126007349" target="_blank" class="social-btn" aria-label="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
+          <a href="https://www.facebook.com/share/18Wk1KqjZ5/?mibextid=wwXIfr" target="_blank" class="social-btn" aria-label="Facebook"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg></a>
+          <a href="mailto:cawe@fud.edu.ng" class="social-btn" aria-label="Email"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M0 3v18h24v-18h-24zm6.623 7.929l-4.623 5.712v-9.458l4.623 3.746zm-4.141-5.929h19.035l-9.517 7.713-9.518-7.713zm5.694 7.188l3.824 3.099 3.83-3.104 5.612 6.817h-18.779l5.513-6.812zm9.208-1.264l4.616-3.741v9.348l-4.616-5.607z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <div class="footer-copy">
+        &copy; 2026 Centre for Arid Zone and Wetlands Ecology (CAWE). All Rights Reserved.
+      </div>
+      <div class="footer-affiliation">
+        Affiliated with Federal University Dutse
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+  <!-- Definitions for gradients -->
+  <defs>
+    <!-- Sun Gradient -->
+    <linearGradient id="sunGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF066" />
+      <stop offset="100%" stop-color="#FF9E00" />
+    </linearGradient>
+
+    <!-- Sand Dune Gradient -->
+    <linearGradient id="duneGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E5A93C" />
+      <stop offset="100%" stop-color="#9C521A" />
+    </linearGradient>
+
+    <!-- Wetland Leaf Gradient -->
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4EBA6F" />
+      <stop offset="100%" stop-color="#1B6D36" />
+    </linearGradient>
+
+    <!-- Wetland Water Gradient -->
+    <linearGradient id="waterGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#45D6D8" />
+      <stop offset="100%" stop-color="#005B7F" />
+    </linearGradient>
+
+    <!-- Inner Shadow Filter -->
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="1" dy="2" stdDeviation="1.5" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Outer Ring (Subtle) -->
+  <circle cx="60" cy="60" r="56" fill="none" stroke="#e0e0e0" stroke-width="1" opacity="0.3" />
+
+  <!-- The Sun (Arid Zone) -->
+  <circle cx="45" cy="45" r="18" fill="url(#sunGrad)" />
+
+  <!-- Wetland Water Droplet (Ecology) -->
+  <path d="M 75,55 C 75,40 60,30 60,30 C 60,30 45,40 45,55 C 45,67 56,76 60,76 C 64,76 75,67 75,55 Z" fill="url(#waterGrad)" opacity="0.8" filter="url(#shadow)" />
+
+  <!-- Sand Dune (Arid Zone) -->
+  <path d="M 10,75 C 30,65 50,55 70,68 C 90,81 105,73 110,70 L 110,110 L 10,110 Z" fill="url(#duneGrad)" />
+  <path d="M 10,75 C 35,70 55,60 85,73 C 100,79 105,73 110,70" fill="none" stroke="#FFD075" stroke-width="1.5" opacity="0.7" />
+
+  <!-- Wetland Leaf (Ecology) -->
+  <path d="M 60,30 C 72,30 84,40 82,58 C 81,67 74,74 60,76 C 60,76 70,60 65,48 C 61,38 60,30 60,30 Z" fill="url(#leafGrad)" filter="url(#shadow)" />
+  
+  <!-- Stylized Ripples (Wetland) -->
+  <path d="M 25,88 C 40,84 60,84 75,88 M 40,94 C 52,91 68,91 80,94" fill="none" stroke="#45D6D8" stroke-width="2" stroke-linecap="round" opacity="0.6" />
+</svg>

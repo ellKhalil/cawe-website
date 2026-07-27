@@ -70,7 +70,29 @@ $events = $stmt->fetchAll();
     </div>
 
     <div class="gallery-grid" id="news-grid-container">
+      <?php foreach ($events as $event): ?>
+      <div class="gallery-card">
+        <div class="gallery-img-wrapper" style="background-color: var(--bg-light); display: flex; align-items: center; justify-content: center; height: 250px; overflow: hidden;">
+          <img src="<?php echo htmlspecialchars($event->image_url); ?>" alt="<?php echo htmlspecialchars($event->title); ?>" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+        <div class="gallery-body">
+          <h4 style="margin-top: 0; margin-bottom: 0.5rem; color: var(--primary-teal);"><?php echo htmlspecialchars($event->title); ?></h4>
+          <?php if (!empty($event->event_date)): ?>
+            <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.5rem;">
+              <strong>Date:</strong> <?php echo htmlspecialchars(date('F j, Y', strtotime($event->event_date))); ?>
+            </p>
+          <?php endif; ?>
+          <p class="gallery-text">
+            <?php echo htmlspecialchars($event->description); ?>
+          </p>
+        </div>
       </div>
+      <?php endforeach; ?>
+      
+      <?php if (empty($events)): ?>
+        <p style="text-align: center; color: var(--text-muted); grid-column: 1 / -1; padding: 2rem;">No events have been published yet.</p>
+      <?php endif; ?>
+    </div>
 
     </div>
   </main>
@@ -138,7 +160,7 @@ $events = $stmt->fetchAll();
         &copy; 2026 Centre for Arid Zone and Wetlands Ecology (CAWE). All Rights Reserved.
       </div>
       <div class="footer-affiliation">
-        Affiliated with Federal University Dutse
+        Affiliated with Federal University Dutse | <a href="login.php" style="color: var(--primary-teal-light); text-decoration: none; font-weight: 600;">Admin Login</a>
       </div>
     </div>
   </footer>

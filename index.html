@@ -33,7 +33,7 @@
           <li><a href="about.html" class="nav-link" id="nav-about">About Us</a></li>
           <li><a href="team.html" class="nav-link" id="nav-team">CAWE Team</a></li>
           <li><a href="projects.html" class="nav-link" id="nav-projects">Projects</a></li>
-          <li><a href="gallery.html" class="nav-link" id="nav-gallery">Gallery/News</a></li>
+          <li><a href="events.php" class="nav-link" id="nav-gallery">Events</a></li>
           <li><a href="contact.html" class="nav-link" id="nav-contact">Contact</a></li>
           <li class="nav-socials" style="display: flex; gap: 0.8rem; align-items: center; margin-left: 1rem;">
             <a href="https://www.linkedin.com/in/centre-for-arid-zone-and-wetlands-ecology-126007349" target="_blank" title="LinkedIn" style="color: var(--primary-teal); transition: color 0.3s;"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
@@ -48,8 +48,8 @@
   <!-- Hero Section -->
   <main>
     <section class="dunes-hero" id="home-hero">
-      <div class="container">
-        <div class="hero-content">
+      <div class="container grid-2">
+        <div class="hero-content" style="max-width: 100%;">
           <span class="badge">Ecology & Conservation</span>
           <h1>Welcome to the <span>Centre for Arid Zone and Wetlands Ecology (CAWE)</span></h1>
           <p>
@@ -63,12 +63,114 @@
           </p>
           <div class="hero-buttons">
             <a href="projects.html" class="btn btn-sand" id="hero-btn-projects">Explore Our Projects</a>
-            <a href="about.html" class="btn btn-secondary" style="color: white; border-color: white;" id="hero-btn-about">Learn More</a>
+            <a href="about.html" class="btn btn-secondary" id="hero-btn-about">Learn More</a>
           </div>
+        </div>
+        <div class="hero-image-wrapper" style="height: 100%; display: flex; align-items: center; justify-content: center; position: relative;">
+          <img src="images/oasis.jpg" alt="Beautiful Oasis" style="width: 100%; height: 450px; object-fit: cover; border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards; animation-delay: 0.2s; opacity: 0; border: 1px solid var(--border-color);">
         </div>
       </div>
     </section>
   </main>
+
+  <!-- Core Focus Section -->
+  <section class="section-padding bg-light">
+    <div class="container">
+      <div class="text-center pillars-heading">
+        <span class="badge">Our Mission</span>
+        <h2>Core Focus Areas</h2>
+        <p style="max-width: 600px; margin: 0 auto;">Dedicated to sustainable ecosystems, community resilience, and impactful biodiversity conservation across Nigeria.</p>
+      </div>
+      
+      <div class="pillars-grid">
+        <div class="pillar-card">
+          <div class="pillar-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z" />
+            </svg>
+          </div>
+          <h3>Arid Zone Ecology</h3>
+          <p>Restoring degraded drylands and combating desertification through innovative, science-backed ecological interventions.</p>
+        </div>
+        
+        <div class="pillar-card">
+          <div class="pillar-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 3v1.5M3 21v-6m0 0l2.77-.693a9 9 0 016.208.682l.108.054a9 9 0 006.086.71l3.114-.732a48.524 48.524 0 01-.005-10.499l-3.11.732a9 9 0 01-6.085-.711l-.108-.054a9 9 0 00-6.208-.682L3 4.5M3 15V4.5" />
+            </svg>
+          </div>
+          <h3>Wetland Conservation</h3>
+          <p>Protecting critical wetland habitats, ensuring water security, and preserving sanctuaries for migratory bird species.</p>
+        </div>
+        
+        <div class="pillar-card">
+          <div class="pillar-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z" />
+            </svg>
+          </div>
+          <h3>Community Empowerment</h3>
+          <p>Equipping local populations with sustainable livelihood practices to foster harmony between humans and nature.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Projects Teaser -->
+  <section class="section-padding" style="background-color: var(--bg-white);">
+    <div class="container">
+      <div class="text-center pillars-heading">
+        <span class="badge" style="background-color: rgba(229, 169, 60, 0.1); color: var(--secondary-sand-dark); border-color: rgba(229, 169, 60, 0.2);">Our Impact</span>
+        <h2>Featured Initiatives</h2>
+      </div>
+      
+      <div class="projects-grid">
+        <a href="projects.html" class="project-card">
+          <div class="project-visual">
+            <h3 style="color: white; z-index: 2; margin: 0;">Hadejia-Nguru Wetlands</h3>
+          </div>
+          <div class="pillar-card" style="border: none; box-shadow: none; padding: 2rem;">
+            <h3>Biodiversity Survey</h3>
+            <p>Comprehensive cataloging of avian and aquatic species in the critical Hadejia-Nguru wetland basin.</p>
+          </div>
+        </a>
+        <a href="projects.html" class="project-card">
+          <div class="project-visual">
+            <h3 style="color: white; z-index: 2; margin: 0;">Great Green Wall</h3>
+          </div>
+          <div class="pillar-card" style="border: none; box-shadow: none; padding: 2rem;">
+            <h3>Reforestation Drive</h3>
+            <p>Community-led tree planting initiatives aiming to halt desert encroachment in northern Jigawa.</p>
+          </div>
+        </a>
+        <a href="projects.html" class="project-card">
+          <div class="project-visual">
+            <h3 style="color: white; z-index: 2; margin: 0;">Sustainable Agriculture</h3>
+          </div>
+          <div class="pillar-card" style="border: none; box-shadow: none; padding: 2rem;">
+            <h3>Drought-Resistant Crops</h3>
+            <p>Training farmers in dryland regions on adopting resilient crops and modern irrigation techniques.</p>
+          </div>
+        </a>
+      </div>
+      
+      <div class="text-center" style="margin-top: 3.5rem;">
+        <a href="projects.html" class="btn btn-primary">View All Projects <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" style="margin-left: 0.5rem;"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" /></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action Banner -->
+  <section class="cta-section">
+    <div class="container text-center cta-content">
+      <h2 style="color: white; font-size: 2.5rem; margin-bottom: 1.5rem;">Join Us in Protecting Our Planet</h2>
+      <p style="color: var(--text-light-muted); font-size: 1.15rem; max-width: 700px; margin: 0 auto 2.5rem auto;">Whether you're a researcher, student, or passionate conservationist, there's a place for you in our mission to restore and protect Nigeria's critical ecosystems.</p>
+      <div class="hero-buttons" style="justify-content: center;">
+        <a href="contact.html" class="btn btn-sand">Partner With Us</a>
+        <a href="about.html" class="btn btn-secondary" style="color: white; border-color: rgba(255,255,255,0.5);">Learn More</a>
+      </div>
+    </div>
+  </section>
 
   <!-- Footer Section -->
   <footer class="site-footer">
@@ -90,7 +192,7 @@
           <li><a href="about.html">About Us</a></li>
           <li><a href="team.html">CAWE Team</a></li>
           <li><a href="projects.html">Projects</a></li>
-          <li><a href="gallery.html">Gallery/News</a></li>
+          <li><a href="events.php">Gallery/News</a></li>
           <li><a href="contact.html">Contact Us</a></li>
         </ul>
       </div>
